@@ -4,8 +4,8 @@ import matplotlib.pyplot as plt
 from matplotlib import cm, colors
 
 full_map = []
-cmap = colors.ListedColormap(['blue','yellow','limegreen', 'green', 'grey'])
-bounds=[-0.35,-0.308,-0.3,0.1,0.3,0.38]
+cmap = colors.ListedColormap(['blue','yellow','limegreen', 'green', 'grey','dimgrey'])
+bounds=[-0.35,-0.308,-0.3,0.1,0.3,0.36,0.37]
 norm = colors.BoundaryNorm(bounds, cmap.N)
 
 def MapGen(width, height, scale):
@@ -13,5 +13,5 @@ def MapGen(width, height, scale):
 
     return full_map
 
-plt.imshow(MapGen(800, 800, 50), cmap=cmap, norm=norm)
+plt.imshow(MapGen(800, 800, 100), cmap=cmap, norm=norm)
 plt.show()
