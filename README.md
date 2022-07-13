@@ -6,4 +6,4 @@ Petit projet de MMORPG mais en bien plus petit et simple.
 
 ## Génération du monde
 
-![Fig. 1](https://ibb.co/TPBqCPV)
+![Fig. 1](https://i.ibb.co/JrRFhrf/Figure-1.png)
